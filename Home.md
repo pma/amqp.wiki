@@ -1,8 +1,8 @@
 ## Main topics
 
-- API reference: https://hexdocs.pm/amqp/api-reference.html#content
-- Readme: https://github.com/pma/amqp/blob/master/README.md
-- Release notes(changelog): https://github.com/pma/amqp/releases
+- [API reference](https://hexdocs.pm/amqp/api-reference.html#content)
+- [README](https://github.com/pma/amqp/blob/master/README.md)
+- [Release notes](https://github.com/pma/amqp/releases)
 
 ## Additional topics
 
