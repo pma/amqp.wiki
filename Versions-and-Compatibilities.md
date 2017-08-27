@@ -12,7 +12,7 @@ Status: current stable version
 
 - Elixir: ~> 1.3
 - OTP: ~> 19
-- RabbitMQ: => 3.6.11
+- RabbitMQ: => 3.6.7
 
 ## 0.2.x
 
