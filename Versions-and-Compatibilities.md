@@ -14,6 +14,8 @@ Status: current stable version
 - OTP: ~> 19
 - RabbitMQ: => 3.6.7
 
+For OTP 20.0+, you need amqp_client 3.6.11+.
+
 ## 0.2.x
 
 Status: maintenance (only severe security bug fix)
