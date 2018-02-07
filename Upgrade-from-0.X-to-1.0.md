@@ -60,3 +60,12 @@ Then you would notice the error.
 
 We have changed most APIs in such way on 1.0.
 Please check your code and change the calls by following the instruction above to support 1.0.
+
+## lager
+
+AMQP 1.0 also upgrades `rabbit_common` and `amqp_client` from 3.6.x to 3.7.x.
+It adds some dependencies and one of them is [lager](https://github.com/erlang-lager/lager).
+
+To configure the logging, please read [their document](https://github.com/erlang-lager/lager#configuration).
+You can use config.exs.
+See [AMQP configuration](https://github.com/pma/amqp/blob/master/config/config.exs) as an example.
