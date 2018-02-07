@@ -64,7 +64,7 @@ Please check your code and change the calls by following the instruction above t
 ## lager
 
 AMQP 1.0 also upgrades `rabbit_common` and `amqp_client` from 3.6.x to 3.7.x.
-It adds some dependencies and one of them is [lager](https://github.com/erlang-lager/lager).
+It adds some dependencies and [lager](https://github.com/erlang-lager/lager) is one of them.
 
 To configure the logging, please read [their document](https://github.com/erlang-lager/lager#configuration).
 You can use config.exs.
