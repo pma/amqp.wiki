@@ -2,9 +2,9 @@
 
 Status: development version
 
-- Elixir: ~> 1.3
+- Elixir: ~> 1.5
 - OTP: ~> 19
-- RabbitMQ: => 3.6.11
+- RabbitMQ: ~> 3.7.3
 
 ## 0.3.x
 
@@ -12,7 +12,7 @@ Status: current stable version
 
 - Elixir: ~> 1.3
 - OTP: ~> 19
-- RabbitMQ: => 3.6.7
+- RabbitMQ: ~> 3.6.7
 
 For OTP 20.0+, you need amqp_client 3.6.11+.
 
