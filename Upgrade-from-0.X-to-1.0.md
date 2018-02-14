@@ -70,6 +70,13 @@ To configure the logging, please read [their document](https://github.com/erlang
 You can use config.exs.
 See [AMQP configuration](https://github.com/pma/amqp/blob/master/config/config.exs) as an example.
 
+## amqp_client
+
+Please check the following pages for other update information.
+
+- https://github.com/rabbitmq/rabbitmq-server/releases/tag/v3.7.0
+- https://github.com/rabbitmq/rabbitmq-common/releases/tag/v3.7.3
+
 ## Connection.open_direct/1 has been removed
 
 `Connection.open_redirect/1` has stopped working because of an issue on amqp_client.
