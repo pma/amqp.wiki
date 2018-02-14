@@ -69,3 +69,10 @@ It adds some dependencies and [lager](https://github.com/erlang-lager/lager) is 
 To configure the logging, please read [their document](https://github.com/erlang-lager/lager#configuration).
 You can use config.exs.
 See [AMQP configuration](https://github.com/pma/amqp/blob/master/config/config.exs) as an example.
+
+## Connection.open_direct/1 has been removed
+
+`Connection.open_redirect/1` has stopped working because of an issue on amqp_client.
+The API has been removed from amqp 1.0.0.
+We will be adding it again once it has been sorted on amqp_client.
+Check this issue for more detail: https://github.com/pma/amqp/issues/73
