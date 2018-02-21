@@ -68,7 +68,7 @@ It adds some dependencies and [lager](https://github.com/erlang-lager/lager) is 
 
 To configure the logging, please read [their document](https://github.com/erlang-lager/lager#configuration).
 You can use config.exs.
-See [AMQP configuration](https://github.com/pma/amqp/blob/master/config/config.exs) as an example.
+See [AMQP configuration](https://github.com/pma/amqp/blob/master/config/config.exs) and [mix.exs](https://github.com/pma/amqp/blob/master/mix.exs#L25) as an example.
 
 ## amqp_client
 
