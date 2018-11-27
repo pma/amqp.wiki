@@ -1,14 +1,22 @@
-## 1.0.x
+## 1.1.x
 
-Status: development version
+Status: current stable version
 
 - Elixir: ~> 1.5
-- OTP: ~> 19
+- OTP: ~> 21
+- RabbitMQ: ~> 3.7.9
+
+## 1.0.x
+
+Status: maintenance (only severe security bug fix)
+
+- Elixir: ~> 1.5
+- OTP: ~> 19, <= 20
 - RabbitMQ: ~> 3.7.3
 
 ## 0.3.x
 
-Status: current stable version
+Status: maintenance (only severe security bug fix)
 
 - Elixir: ~> 1.3
 - OTP: ~> 19
