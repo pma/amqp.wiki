@@ -1,6 +1,15 @@
-The library might work with other versions but we won't officially support them.
+The library might work with other versions but we don't officially support them.
 
-## 1.2.x
+The version of RabbitMQ here means the Erlang client version which this library uses internally.
+
+The RabbitMQ team always update the client and server together and they share the version number.
+The client usually works with a server on a lower version (especially if it's only a patch version difference) so we generally recommend you to use the latest client.
+
+However you are also recommended to upgrade the server regularly to avoid unexpected behaviours caused by the version mismatch.
+
+See also https://www.rabbitmq.com/news.html
+
+## 1.3.x
 
 Status: current stable version
 
@@ -8,9 +17,21 @@ Status: current stable version
 - OTP: ~> 21
 - RabbitMQ: ~> 3.7.11
 
-## 1.1.x
+For OTP 22.0+, you need amqp_client 3.6.15+.
+
+## 1.2.x
 
 Status: maintenance (only severe security bug fix)
+
+- Elixir: ~> 1.7
+- OTP: ~> 21
+- RabbitMQ: ~> 3.7.11
+
+For OTP 22.0+, you need amqp_client 3.6.15+.
+
+## 1.1.x
+
+Status: no longer supported (upgrade highly recommended)
 
 - Elixir: ~> 1.5
 - OTP: ~> 21
@@ -18,7 +39,7 @@ Status: maintenance (only severe security bug fix)
 
 ## 1.0.x
 
-Status: maintenance (only severe security bug fix)
+Status: no longer supported (upgrade highly recommended)
 
 - Elixir: ~> 1.5
 - OTP: 19 ~ 20
