@@ -17,8 +17,6 @@ Status: current stable version
 - OTP: ~> 21
 - RabbitMQ: ~> 3.7.11
 
-For OTP 22.0+, you need amqp_client 3.6.15+.
-
 ## 1.2.x
 
 Status: maintenance (only severe security bug fix)
@@ -26,8 +24,6 @@ Status: maintenance (only severe security bug fix)
 - Elixir: ~> 1.7
 - OTP: ~> 21
 - RabbitMQ: ~> 3.7.11
-
-For OTP 22.0+, you need amqp_client 3.6.15+.
 
 ## 1.1.x
 
@@ -54,6 +50,9 @@ Status: maintenance (only severe security bug fix)
 - RabbitMQ: ~> 3.6.7
 
 For OTP 20.0+, you need amqp_client 3.6.11+.
+
+For OTP 22.0+, you need amqp_client 3.6.15+.
+
 
 ## 0.2.x
 
