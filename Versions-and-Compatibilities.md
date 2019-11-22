@@ -9,6 +9,15 @@ However you are also recommended to upgrade the server regularly to avoid unexpe
 
 See also https://www.rabbitmq.com/news.html
 
+## 1.4.x
+
+Status: Edge version
+
+- Elixir: ~> 1.7
+- OTP: ~> 21
+- RabbitMQ: ~> 3.8.0
+
+
 ## 1.3.x
 
 Status: current stable version
