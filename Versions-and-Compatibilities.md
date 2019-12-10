@@ -9,6 +9,17 @@ However you are also recommended to upgrade the server regularly to avoid unexpe
 
 See also https://www.rabbitmq.com/news.html
 
+You can specify the version for `amqp_client` in your mix.exs.
+
+```elixir
+def deps do
+  [
+    {:amqp, "~> 1.4.0"},
+    {:amqp_client, "~> 3.8.1"}
+  ]
+end
+```
+
 ## 1.4.x
 
 Status: Edge version
