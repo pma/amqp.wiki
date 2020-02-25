@@ -22,7 +22,7 @@ end
 
 ## 1.4.x
 
-Status: Edge version
+Status: current stable version
 
 - Elixir: ~> 1.7
 - OTP: ~> 21
@@ -31,7 +31,7 @@ Status: Edge version
 
 ## 1.3.x
 
-Status: current stable version
+Status: maintenance (only severe security bug fix)
 
 - Elixir: ~> 1.7
 - OTP: ~> 21
@@ -63,7 +63,7 @@ Status: no longer supported (upgrade highly recommended)
 
 ## 0.3.x
 
-Status: maintenance (only severe security bug fix)
+Status: no longer supported (upgrade highly recommended)
 
 - Elixir: ~> 1.3
 - OTP: 19 ~ 20
