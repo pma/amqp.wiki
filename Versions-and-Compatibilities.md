@@ -20,9 +20,18 @@ def deps do
 end
 ```
 
-## 1.5.x
+## 1.6.x
 
 Status: current stable version
+
+- Elixir: ~> 1.7
+- OTP: ~> 21
+- RabbitMQ: ~> 3.8.0
+
+
+## 1.5.x
+
+Status: maintenance (only severe security bug fix)
 
 - Elixir: ~> 1.7
 - OTP: ~> 21
