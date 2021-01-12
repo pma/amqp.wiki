@@ -20,7 +20,7 @@ end
 
 ## 2.0.x
 
-Status: current stable version
+Status: Release Candidate
 
 - Elixir: ~> 1.8
 - OTP: ~> 21
@@ -28,7 +28,7 @@ Status: current stable version
 
 ## 1.6.x
 
-Status: maintenance (only severe security bug fix)
+Status: current stable version
 
 - Elixir: ~> 1.7
 - OTP: ~> 21
