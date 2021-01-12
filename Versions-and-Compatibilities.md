@@ -1,8 +1,6 @@
-The library might work with other versions but we don't officially support them.
-
 The version of RabbitMQ here means the Erlang client version which this library uses internally.
 
-The RabbitMQ team always update the client and server together and they share the version number.
+The RabbitMQ team always update the client and server together and they share the version number between them.
 The client usually works with a server on a lower version (especially if it's only a patch version difference) so we generally recommend you to use the latest client.
 
 However you are also recommended to upgrade the server regularly to avoid unexpected behaviours caused by the version mismatch.
@@ -20,9 +18,17 @@ def deps do
 end
 ```
 
-## 1.6.x
+## 2.0.x
 
 Status: current stable version
+
+- Elixir: ~> 1.8
+- OTP: ~> 21
+- RabbitMQ: ~> 3.8.0
+
+## 1.6.x
+
+Status: maintenance (only severe security bug fix)
 
 - Elixir: ~> 1.7
 - OTP: ~> 21
@@ -40,7 +46,7 @@ Status: maintenance (only severe security bug fix)
 
 ## 1.4.x
 
-Status: maintenance (only severe security bug fix)
+Status: no longer supported (upgrade highly recommended)
 
 - Elixir: ~> 1.7
 - OTP: ~> 21
