@@ -5,7 +5,10 @@ The client usually works with a server on a lower version (especially if it's on
 
 However you are also recommended to upgrade the server regularly to avoid unexpected behaviours caused by the version mismatch.
 
-See also https://www.rabbitmq.com/news.html
+See also:
+
+* https://www.rabbitmq.com/news.html
+* https://github.com/pma/amqp/releases
 
 You can specify the version for `amqp_client` in your mix.exs.
 
