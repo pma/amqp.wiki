@@ -15,11 +15,20 @@ You can specify the version for `amqp_client` in your mix.exs.
 ```elixir
 def deps do
   [
-    {:amqp, "~> 2.0"},
-    {:amqp_client, "~> 3.8.1"}
+    {:amqp, "~> 3.0"},
+    {:amqp_client, "~> 3.9.2"}
   ]
 end
 ```
+
+## 3.0.x
+
+Status: release candidate
+
+- Elixir: ~> 1.9
+- OTP: ~> 22
+- RabbitMQ: ~> 3.9.0
+
 
 ## 2.0.x
 
