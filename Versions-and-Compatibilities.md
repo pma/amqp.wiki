@@ -35,7 +35,7 @@ Status: release candidate
 Status: current stable version
 
 - Elixir: ~> 1.8
-- OTP: ~> 21
+- OTP: ~> 21 and ~< 23
 - RabbitMQ: ~> 3.8.0
 
 ## 1.6.x
