@@ -26,7 +26,7 @@ end
 Status: release candidate
 
 - Elixir: ~> 1.10.3 or ~> 1.11
-- OTP: ~> 23.2
+- OTP: ~> 23.2 or ~> 24
 - RabbitMQ: ~> 3.9.0
 
 
