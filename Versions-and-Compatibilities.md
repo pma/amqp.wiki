@@ -21,18 +21,18 @@ def deps do
 end
 ```
 
-## 3.0.x
+## 3.x
 
-Status: release candidate
+Status: current stable version
 
 - Elixir: ~> 1.10.3 or ~> 1.11
 - OTP: ~> 23.2 or ~> 24
 - RabbitMQ: ~> 3.9.0
 
 
-## 2.0.x
+## 2.x
 
-Status: current stable version
+Status: maintenance (only severe security bug fix)
 
 - Elixir: ~> 1.8
 - OTP: ~> 21 and ~< 23
@@ -40,7 +40,7 @@ Status: current stable version
 
 ## 1.6.x
 
-Status: maintenance (only severe security bug fix)
+Status: no longer supported (upgrade highly recommended)
 
 - Elixir: ~> 1.7
 - OTP: ~> 21
@@ -49,7 +49,7 @@ Status: maintenance (only severe security bug fix)
 
 ## 1.5.x
 
-Status: maintenance (only severe security bug fix)
+Status: no longer supported (upgrade highly recommended)
 
 - Elixir: ~> 1.7
 - OTP: ~> 21
