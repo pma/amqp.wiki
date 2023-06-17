@@ -25,14 +25,15 @@ end
 
 Status: current stable version
 
-- Elixir: ~> 1.10.3 or ~> 1.11
-- OTP: ~> 23.2 or ~> 24
-- RabbitMQ: ~> 3.9.0
+- Elixir: >= 1.11
+- OTP: >= 23.2
+- RabbitMQ: ~> 3.9
 
+RabbitMQ requires specific OTP versions. Please check the OTP compatibility [here](https://www.rabbitmq.com/changelog.html).
 
 ## 2.x
 
-Status: maintenance (only severe security bug fix)
+Status: no longer supported (upgrade highly recommended)
 
 - Elixir: ~> 1.8
 - OTP: ~> 21 and ~< 23
