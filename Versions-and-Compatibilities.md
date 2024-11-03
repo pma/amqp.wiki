@@ -31,7 +31,7 @@ Status: current stable version
 
 RabbitMQ requires specific OTP versions. Please check the OTP compatibility [here](https://www.rabbitmq.com/changelog.html).
 
-Also, note that [the RabbitMQ team reports some performance regressions with OTP 27](https://www.rabbitmq.com/blog/2024/05/23/erlang27-support).
+Also, note that [the RabbitMQ team reported some performance regressions with OTP 27](https://www.rabbitmq.com/blog/2024/05/23/erlang27-support).
 
 
 ## 3.x
