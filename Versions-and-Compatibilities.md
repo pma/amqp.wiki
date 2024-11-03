@@ -1,9 +1,9 @@
 The version of RabbitMQ here means the Erlang client version which this library uses internally.
 
 The RabbitMQ team always update the client and server together and they share the version number between them.
-The client usually works with a server on a lower version (especially if it's only a patch version difference) so we generally recommend you to use the latest client.
+The client usually works with a server on a lower version (especially if it's only a patch version difference) so we generally recommend you use the latest client.
 
-However you are also recommended to upgrade the server regularly to avoid unexpected behaviours caused by the version mismatch.
+However, it is also recommended that you upgrade the server regularly to avoid unexpected behaviours caused by the version mismatch.
 
 See also:
 
@@ -15,21 +15,32 @@ You can specify the version for `amqp_client` in your mix.exs.
 ```elixir
 def deps do
   [
-    {:amqp, "~> 3.0"},
-    {:amqp_client, "~> 3.9.2"}
+    {:amqp, "~> 4.0"},
+    {:amqp_client, "~> 4.0.3"}
   ]
 end
 ```
 
-## 3.x
+## 4.x
 
 Status: current stable version
 
-- Elixir: >= 1.11
-- OTP: >= 23.2
-- RabbitMQ: ~> 3.9
+- Elixir: ~> 1.14
+- OTP: ~> 26
+- RabbitMQ: ~> 4.x and ~> 3.9
 
 RabbitMQ requires specific OTP versions. Please check the OTP compatibility [here](https://www.rabbitmq.com/changelog.html).
+
+Also, note that [the RabbitMQ team reports some performance regressions with OTP 27](https://www.rabbitmq.com/blog/2024/05/23/erlang27-support).
+
+
+## 3.x
+
+Status: maintenance version (upgrade highly recommended)
+
+- Elixir: 1.11 - 1.17
+- OTP: 23.2 - 26.x
+- RabbitMQ: ~> 3.9
 
 ## 2.x
 
